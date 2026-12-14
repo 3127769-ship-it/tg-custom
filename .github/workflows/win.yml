@@ -126,7 +126,7 @@ jobs:
           mkdir artifact
           copy %OUT%\Telegram.exe artifact\Telegram.exe
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         name: Upload TG-PRO artifact.
         with:
           name: TG-PRO-Windows-x64
